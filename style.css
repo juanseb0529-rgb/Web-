@@ -1,0 +1,53 @@
+h1{
+   color:orangered;
+}
+
+body{
+   background-color: steelblue;
+   font-family:sans-serif;
+   margin: 0;
+   padding: 0;
+}
+
+ul{
+   list-style-type:none;
+   margin: 0;
+   padding: 0;
+   overflow: hidden;
+   position: relative;
+   top: 0;
+   background-color:orangered;
+}
+
+li{
+   float: left;
+
+}
+
+li a{
+   float: left;
+   padding: 20px;
+   text-align: center;
+   color: antiquewhite;
+   font-size: 30px;
+
+}
+
+
+li a:hover{
+    color: orangered;
+    background-color: steelblue;
+}
+
+img.poop:hover{
+   opacity: .50;
+}
+
+
+
+
+
+
+
+
+
